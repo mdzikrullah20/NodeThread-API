@@ -1,5 +1,24 @@
 {
+  "name": "nodethread-api",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/mdzikrullah20/NodeThread-API#readme",
+  "bugs": {
+    "url": "https://github.com/mdzikrullah20/NodeThread-API/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdzikrullah20/NodeThread-API.git"
+  },
+  "license": "ISC",
+  "author": "",
+ "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "mysql2": "^3.24.2"
   }
 }
